@@ -1,12 +1,13 @@
 {
   "name": "NutriIQ · Nutrición y entrenamiento",
   "short_name": "NutriIQ",
-  "description": "Planifica tu nutrición y registra fuerza, funcional y HYROX.",
+  "description": "Aplicación personal de nutrición, fuerza y rendimiento.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b100d",
   "theme_color": "#0b100d",
+  "orientation": "portrait",
   "icons": [
     {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
   ]
